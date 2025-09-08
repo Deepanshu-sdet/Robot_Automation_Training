@@ -3,6 +3,7 @@ Library    SeleniumLibrary
 Library    XML
 Library    String
 Resource    ../Locators/LoginPageLocators.robot
+Resource    ../Locators/ProductPageLocators.robot
 
 *** Variables ***
 ${URL}   https://www.amazon.in/
@@ -42,10 +43,10 @@ Open Url And Login Account
     Validate Login Page
 
 SignOut Account And Close Browser
-    Wait Until Element Is Visible    ${AmazonLogo} 
+    Wait Until Element Is Visible    ${AmazonLogo}    ${MaxLimit}    
     Click Element    ${AmazonLogo} 
-    Wait Until Element Is Visible    ${AccountsButton}
+    Wait Until Element Is Visible    ${AccountsButton}    ${MaxLimit} 
     Mouse Over    ${AccountsButton}     
-    Wait Until Element Is Visible    ${SignOut}     
+    Wait Until Element Is Visible    ${SignOut}    ${MaxLimit}    
     Click Element    ${SignOut} 
     Close Browser 

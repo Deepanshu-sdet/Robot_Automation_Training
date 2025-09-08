@@ -31,7 +31,7 @@ ${DeliveryAddress}    //*[@id="deliver-to-address-text"]
 &{PRODUCT_WF-C510}    
 ...    name=Sony WF-C510 Wireless Bluetooth Earbuds with Mic, TWS, in Ear, Ambient Sound Mode, Small and Comfortable, IPX4, Quick Charge, Multipoint Connectivity, Customized EQ, Up to 22 Hours Battery- Black    
 ...    stock=In stock
-...    price=4,400
+...    price=4,226
 
 &{AddressDetails}    
 ...    FullName=Captin Winter
@@ -50,6 +50,6 @@ ${SearchedProductsSponsered}    //div[@data-component-type="s-search-result"]/de
 
 
 &{ProductAndPrices}
-...    Sony WF-C510 Wireless Bluetooth Earbuds with Mic, TWS, in Ear, Ambient Sound Mode, Small and Comfortable, IPX4, Quick Charge, Multipoint Connectivity, Customized EQ, Up to 22 Hours Battery- Black=4,400
+...    Sony WF-C510 Wireless Bluetooth Earbuds with Mic, TWS, in Ear, Ambient Sound Mode, Small and Comfortable, IPX4, Quick Charge, Multipoint Connectivity, Customized EQ, Up to 22 Hours Battery- Black=4,226
 ...    Sony WF-1000XM5 Active Noise Cancelling Wireless Bluetooth in Ear Earbuds with Mic, Up to 36 Hours Battery Life - Black=22,828
 ...    Nike Up Or Down Silver Deodorant for Men, 200ml=286

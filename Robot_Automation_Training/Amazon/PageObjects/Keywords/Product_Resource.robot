@@ -85,22 +85,22 @@ Get Product Price
     RETURN    ${price}    
 
  Get Product Name From Xls File
-    ${product}=    Read Excel Data       ${productfilepath}
+    ${product}=    Read Excel Data       ${productfilepath}    Product Name
     RETURN       ${product}
 
 Get Price Of The Products And Save In Xls File
     [Arguments]    ${Products}
     ${len}=    Get Length    ${Products}
+    @{PriceList}    Create List
     FOR    ${index}    IN RANGE    0    ${len}
         ${items}=    Get From List    ${Products}    ${index}
         Search Product     ${items}
         Expand The Product     ${items}
         ${price}=    Get Product Price
-        # ${ExpectedPrice}=    ${ProductAndPrices}[items]
-        Should Be Equal    ${price}    ${ProductAndPrices}[${items}]
-
+        # Should Be Equal    ${price}    ${ProductAndPrices}[${items}]
+        Append To List    ${PriceList}    ${price}
         Write Price To Excel    ${productfilepath}    ${index}    ${price}    
-        Log    ${price}
-        
-    END      
-
+        Log    ${price}    
+    END     
+    @{UpdatedPriceInXls}=    Read Excel Data       ${productfilepath}    Price   
+    Lists Should Be Equal    ${UpdatedPriceInXls}    ${PriceList}

@@ -10,12 +10,12 @@ import math
 class XlsReader:
 
     @keyword('Read Excel Data')
-    def read_excel_data(self, filename):
+    def read_excel_data(self, filename, colname):
         #return ProductName
 
-        df = pd.read_excel(filename, sheet_name='Sheet1', usecols=['Product Name'], engine='openpyxl')
+        df = pd.read_excel(filename, sheet_name='Sheet1', usecols=[colname], engine='openpyxl')
         df = df.dropna()
-        ProductInfo = df['Product Name'].tolist()
+        ProductInfo = df[colname].tolist()
         print(ProductInfo)
         return ProductInfo
     
