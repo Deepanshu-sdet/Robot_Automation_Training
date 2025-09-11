@@ -51,6 +51,7 @@ Add New Delivery Address
     ${locator}    Replace String    ${State}    state    ${AddressDetails}[State]
     Click Element    ${locator}
     Wait Until Keyword Succeeds    5x    1s    Click Element    ${UseThisAddress}
+    Wait Until Element Is Not Visible    ${UseThisAddress}    ${MaxLimit}
 
 Verify Delivery Address
     [Arguments]    ${Address}

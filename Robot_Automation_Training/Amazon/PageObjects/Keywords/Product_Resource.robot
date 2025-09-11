@@ -9,7 +9,7 @@ Resource    ../Locators/LoginPageLocators.robot
 Resource    ../Locators/ProductPageLocators.robot
 
 *** Variables ***
-${productfilepath}    C:\\Users\\deepanshu\\Desktop\\Automation_Training\\Amazon\\TestData\\Products.xlsx
+${productfilepath}    C:\\Users\\deepanshu\\Desktop\\Amazon_Automatiom\\Robot_Automation_Training\\Amazon\\TestData\\Products.xlsx
 *** Keywords ***
 
 Search Product
